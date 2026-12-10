@@ -1,0 +1,109 @@
+{
+  "source_document": "Siva_Resume.docx",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "SIVAGOWRI R"
+    },
+    {
+      "type": "paragraph",
+      "text": "6381712847  |  sivagowri112006@gmail.com  |  Coimbatore, Tamil Nadu, India"
+    },
+    {
+      "type": "paragraph",
+      "text": "EDUCATION"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kathir College of Engineering2024–2028"
+    },
+    {
+      "type": "paragraph",
+      "text": "B.E. Electronics and Communication Engineering |  CGPA: 9.0/10"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ruby Matric Hr. Sec. School                                                                                                                                                   2022–2023"
+    },
+    {
+      "type": "paragraph",
+      "text": "HSC  |  84.16%"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ruby Matric Hr. Sec. School                                                                                                                                                   2021–2022"
+    },
+    {
+      "type": "paragraph",
+      "text": "SSLC  |  83.6%"
+    },
+    {
+      "type": "paragraph",
+      "text": "PROJECTS"
+    },
+    {
+      "type": "paragraph",
+      "text": "SmartRoad AI — Smart Pothole Detection & Road Damage Reporting  |  Python, Flask, OpenCV, Google Maps, Twilio"
+    },
+    {
+      "type": "paragraph",
+      "text": "•  Created a web app that detects potholes from uploaded photos and classifies damage severity as Low, Medium or High."
+    },
+    {
+      "type": "paragraph",
+      "text": "•  Implemented a municipality dashboard with Google Maps, Excel-based team allocation, JWT authentication, status tracking and WhatsApp alerts; added English/Tamil/Hindi UI and webcam capture."
+    },
+    {
+      "type": "paragraph",
+      "text": "Privacy-First Document Verification & Face Matching System  |  Python, FastAPI, PaddleOCR, DeepFace, OpenCV"
+    },
+    {
+      "type": "paragraph",
+      "text": "•  Developed a local-first Aadhaar and PAN verification app that processes documents on-premise without external API dependencies."
+    },
+    {
+      "type": "paragraph",
+      "text": "•  Built OCR and face-matching workflows with PaddleOCR, DeepFace (ArcFace/RetinaFace) and OpenCV, plus a FastAPI backend and validation dashboard"
+    },
+    {
+      "type": "paragraph",
+      "text": "INTERNSHIP"
+    },
+    {
+      "type": "paragraph",
+      "text": "GrowMaxx — AI Developer Intern"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gained hands-on training in programming fundamentals, problem-solving, Data Structures and Algorithms (DSA), and optimization techniques."
+    },
+    {
+      "type": "paragraph",
+      "text": "Worked on the GrowMaxx platform, contributing to feature enhancements, new functionality development, and AI-assisted software development."
+    },
+    {
+      "type": "paragraph",
+      "text": "Developed a professional portfolio website with database integration using modern AI-powered tools such as Perplexity and Cursor."
+    },
+    {
+      "type": "paragraph",
+      "text": "TECHNICAL SKILLS"
+    },
+    {
+      "type": "paragraph",
+      "text": "Languages: C, C++, Python, Java"
+    },
+    {
+      "type": "paragraph",
+      "text": "Core Areas: Diodes, BJT, MOSFET, Data Structures and Algorithms"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tools / Platforms: Matlab, Scilab, Vivado Simulator"
+    },
+    {
+      "type": "paragraph",
+      "text": "Soft Skills: Adaptability, Self-learning, Leadership, Communication, Patience"
+    }
+  ]
+}
